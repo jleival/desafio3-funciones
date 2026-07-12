@@ -12,6 +12,14 @@ El objetivo es aplicar los conocimientos sobre funciones en JavaScript, Arrow Fu
 
 ---
 
+## 🌐 Demo
+
+Haz clic en el siguiente botón para ver el proyecto en funcionamiento:
+
+[![Ver Demo](https://img.shields.io/badge/🌐%20Ver%20Demo-GitHub%20Pages-2ea44f?style=for-the-badge)](https://jleival.github.io/desafio3-funciones/)
+
+---
+
 ## 🎯 Objetivos
 
 - Transformar una función declarativa en una función de expresión.
