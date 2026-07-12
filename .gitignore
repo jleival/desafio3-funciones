@@ -1,0 +1,38 @@
+# =========================
+# Sistema Operativo: macOS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Archivos ocultos que crea Mac al copiar archivos
+._*
+
+# Archivos de la papelera y Spotlight
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Archivos de red en Mac
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# =========================
+# Editor: Visual Studio Code
+# =========================
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# Historial local de VS Code
+.history/

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>4 colores</title>
+  </head>
+  <body>
+    <div id="azul" style="width: 200px; height: 200px; background: blue"></div>
+    <div id="rojo" style="width: 200px; height: 200px; background: red"></div>
+    <div
+      id="verde"
+      style="width: 200px; height: 200px; background: green"
+    ></div>
+    <div
+      id="amarillo"
+      style="width: 200px; height: 200px; background: yellow"
+    ></div>
+    <br />
+    <div
+      id="key"
+      style="
+        width: 200px;
+        height: 200px;
+        background: white;
+        border: 1px solid black;
+      "
+    ></div>
+    <script>
+      function negro(e) {
+        e.target.style.backgroundColor = "black";
+      }
+      ["azul", "rojo", "verde", "amarillo"].forEach((id) =>
+        document.getElementById(id).addEventListener("click", negro),
+      );
+      let color = "";
+      const key = document.getElementById("key");
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "a") {
+          color = "pink";
+          key.style.backgroundColor = color;
+        } else if (e.key === "s") {
+          color = "orange";
+          key.style.backgroundColor = color;
+        } else if (e.key === "d") {
+          color = "skyblue";
+          key.style.backgroundColor = color;
+        } else if (e.key === "q") {
+          crear("purple");
+        } else if (e.key === "w") {
+          crear("gray");
+        } else if (e.key === "e") {
+          crear("brown");
+        }
+      });
+      function crear(c) {
+        const d = document.createElement("div");
+        d.style.cssText = "width:200px;height:200px;background:" + c + ";";
+        document.body.appendChild(d);
+      }
+    </script>
+  </body>
+</html>
